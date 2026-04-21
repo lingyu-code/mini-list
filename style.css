@@ -38,13 +38,20 @@ body {
 .todo-item {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 8px;
     background: #fafafa;
     border-radius: 6px;
     margin-bottom: 10px;
 }
 
-.todo-item.completed {
-    text-decoration: line-through;
-    color: #aaa;
+.todo-right {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-input {
+    padding: 6px;
+    font-size: 14px;
+    width: 180px;
 }
